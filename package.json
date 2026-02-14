@@ -1,0 +1,38 @@
+{
+  "name": "sistema-ai-claude-sdk",
+  "version": "1.0.0",
+  "description": "Sistema de IA que orquesta generación de documentación y ejecución de tareas usando Claude SDK",
+  "main": "dist/index.js",
+  "bin": {
+    "sistema-ai": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "test": "jest",
+    "test:unit": "jest --testPathPattern=tests/unit",
+    "test:properties": "jest --testPathPattern=tests/properties",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "ai",
+    "claude",
+    "sdk",
+    "automation"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.0",
+    "fast-check": "^3.19.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^2.1.42",
+    "@anthropic-ai/sdk": "^0.24.0"
+  }
+}
